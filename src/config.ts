@@ -1,17 +1,17 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Rashedul Hasan Rafi",
+  title: "Full Stack Web developer",
+  description: "Portfolio website of RH Rafi",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
+    email: "rashedrafi145@gmail.com",
+    linkedin: "https://www.linkedin.com/in/rh-rafi-finix145/",
     twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    github: "https://github.com/1ysand3r/",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "Aspiring Full-Stack Web Developer with hands-on training in building responsive, secure web applications using Next.js, Tailwind CSS, and MongoDB. Experienced in implementing end-to-end authentication flows with Better Auth and designing structured database schemas with Mongoose. Eager to contribute clean, maintainable code to a collaborative engineering team.",
+  skills: ["Javascript", "Typescript", "React", "Node.js", "Next.js", "Tailwind CSS", "BetterAuth", "C", "Bash"],
   projects: [
     {
       name: "AI Dev Roundup Newsletter",
@@ -35,43 +35,43 @@ export const siteConfig = {
       skills: ["React", "Node.js", "AWS"],
     },
   ],
-  experience: [
-    {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
-      bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
-      ],
-    },
-    {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
-      bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
-      ],
-    },
-    {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
-      bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
-      ],
-    },
-  ],
+  // experience: [
+  //   {
+  //     company: "Tech Company",
+  //     title: "Senior Software Engineer",
+  //     dateRange: "Jan 2022 - Present",
+  //     bullets: [
+  //       "Led development of microservices architecture serving 1M+ users",
+  //       "Reduced API response times by 40% through optimization",
+  //       "Mentored team of 5 junior developers",
+  //     ],
+  //   },
+  //   {
+  //     company: "Startup Inc",
+  //     title: "Full Stack Developer",
+  //     dateRange: "Jun 2020 - Dec 2021",
+  //     bullets: [
+  //       "Built and launched MVP product from scratch using React and Node.js",
+  //       "Implemented CI/CD pipeline reducing deployment time by 60%",
+  //       "Collaborated with product team to define technical requirements",
+  //     ],
+  //   },
+  //   {
+  //     company: "Digital Agency",
+  //     title: "Frontend Developer",
+  //     dateRange: "Aug 2018 - May 2020",
+  //     bullets: [
+  //       "Developed responsive web applications for 20+ clients",
+  //       "Improved site performance scores by 35% on average",
+  //       "Introduced modern JavaScript frameworks to legacy codebases",
+  //     ],
+  //   },
+  // ],
   education: [
     {
-      school: "University Name",
+      school: "Green University of Bangladesh",
       degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      dateRange: "2025 - present",
       achievements: [
         "Graduated Magna Cum Laude with 3.8 GPA",
         "Dean's List all semesters",
@@ -79,9 +79,9 @@ export const siteConfig = {
       ],
     },
     {
-      school: "Online Platform",
+      school: "Online Platform - Programming Hero",
       degree: "Full Stack Development Certificate",
-      dateRange: "2019",
+      dateRange: "2026",
       achievements: [
         "Completed 500+ hours of coursework",
         "Built 10+ portfolio projects",
