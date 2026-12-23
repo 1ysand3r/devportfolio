@@ -7,4 +7,6 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
+  site: 'https://1ysand3r.github.io',
+  base: '/dev-portfolio',
 });
