@@ -8,5 +8,5 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   site: 'https://1ysand3r.github.io',
-  base: '/',
+  base: '/dev-portfolio',
 });
